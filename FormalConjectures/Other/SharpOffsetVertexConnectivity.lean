@@ -38,8 +38,7 @@ offset graph is $k$-vertex-connected.
 The span bound is written as $e-d+1\leq m+k$ for all $d,e\in D$.
 The hypothesis that $D$ is nonempty follows from the two sign-count bounds.
 -/
-@[category research open, AMS 5]
-@[question]
+@[category research open, question, AMS 5]
 theorem sharp_vertex_connectivity (D : Finset ℤ) (m k : ℕ)
     (hk : 3 ≤ k)
     (hneg : k ≤ (D.filter (· < 0)).card)
